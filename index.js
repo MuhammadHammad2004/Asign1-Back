@@ -1,6 +1,6 @@
 import express from "express";
 import mongoose from "mongoose";
-import { userModel } from "./Model/userSchema.js";
+import { userModel } from "./Model/Schema.js";
 import cors from "cors";
 
 const app = express();
